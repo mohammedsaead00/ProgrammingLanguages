@@ -1,0 +1,15 @@
+D:\c sharp\projects\ProgrammingLanguages\bin\Debug\net9.0\ProgrammingLanguages.exe
+D:\c sharp\projects\ProgrammingLanguages\bin\Debug\net9.0\ProgrammingLanguages.deps.json
+D:\c sharp\projects\ProgrammingLanguages\bin\Debug\net9.0\ProgrammingLanguages.runtimeconfig.json
+D:\c sharp\projects\ProgrammingLanguages\bin\Debug\net9.0\ProgrammingLanguages.dll
+D:\c sharp\projects\ProgrammingLanguages\bin\Debug\net9.0\ProgrammingLanguages.pdb
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\ProgrammingLanguages.GeneratedMSBuildEditorConfig.editorconfig
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\ProgrammingLanguages.AssemblyInfoInputs.cache
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\ProgrammingLanguages.AssemblyInfo.cs
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\ProgrammingLanguages.csproj.CoreCompileInputs.cache
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\ProgrammingLanguages.sourcelink.json
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\ProgrammingLanguages.dll
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\refint\ProgrammingLanguages.dll
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\ProgrammingLanguages.pdb
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\ProgrammingLanguages.genruntimeconfig.cache
+D:\c sharp\projects\ProgrammingLanguages\obj\Debug\net9.0\ref\ProgrammingLanguages.dll
